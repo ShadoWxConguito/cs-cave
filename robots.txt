@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shadowxconguito.github.io/cs-cave/sitemap.xml
